@@ -1,5 +1,5 @@
 
-# Hi, I'm Gokul Nath 👋
+# Hi, I'm Gokulnath 👋
 
 ### Aspiring Software Tester
 
