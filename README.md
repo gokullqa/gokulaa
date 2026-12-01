@@ -26,3 +26,11 @@ BCA Graduate | Software Testing Enthusiast
 
 ## Career Goal
 To build my career as a Software Tester and contribute to software quality.
+
+
+## 🤝 Connect With Me
+
+- **GitHub:** [Gokul Nath](https://github.com/gokulaa000)
+- **LinkedIn:** [My LinkedIn Profile](www.linkedin.com/in/gokulnath-g-32ab7b329)
+- **Email:** Gokulaa000@gmail.com
+
